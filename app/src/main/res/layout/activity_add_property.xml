@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Property"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0A7D4F" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="List your property for sale"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- PROPERTY TITLE -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Property Title"
+            android:background="@drawable/background_edittext_rounded"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- PROPERTY TYPE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Property Type"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnLand"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Land"
+                android:backgroundTint="#0A7D4F"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnHouse"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="House"/>
+        </LinearLayout>
+
+        <!-- LOCATION -->
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Location"
+            android:background="@drawable/background_edittext_rounded"
+            android:padding="12dp"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvPickOnMap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pick on Map"
+            android:textColor="#0A7D4F"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvUseGps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Use Current Location (GPS)"
+            android:textColor="#0A7D4F"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- PRICE -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price (LKR)"
+            android:inputType="numberDecimal"
+            android:background="@drawable/background_edittext_rounded"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- SIZE -->
+        <EditText
+            android:id="@+id/etSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Size (e.g. 25 Perches)"
+            android:background="@drawable/background_edittext_rounded"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- DESCRIPTION -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Description"
+            android:gravity="top"
+            android:background="@drawable/background_edittext_rounded"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- PUBLISH BUTTON -->
+        <Button
+            android:id="@+id/btnPublish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Publish Property"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0A7D4F"
+            android:padding="14dp"/>
+
+    </LinearLayout>
+</ScrollView>
+
+    <!-- BOTTOM NAVIGATION (AFTER SCROLLVIEW) -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:menu="@menu/bottom_nav_menu"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

@@ -1,0 +1,4 @@
+<resources>
+    <!-- Replace YOUR_API_KEY_HERE with your real key -->
+    <string name="google_maps_key">AIzaSyAiVUOewybdzKJzzLuweDtAzdTk6M_oSaA</string>
+</resources>
